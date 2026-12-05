@@ -1,0 +1,47 @@
+{
+    "model": "YAMNet",
+    "sample_rate": 16000,
+    "timestamp": "2026-11-30 13:31:04",
+    "top_predictions": [
+        {
+            "sound": "Speech",
+            "confidence": 0.7545
+        },
+        {
+            "sound": "Narration, monologue",
+            "confidence": 0.0182
+        },
+        {
+            "sound": "Animal",
+            "confidence": 0.0157
+        },
+        {
+            "sound": "Bird",
+            "confidence": 0.0151
+        },
+        {
+            "sound": "Conversation",
+            "confidence": 0.0149
+        },
+        {
+            "sound": "Wild animals",
+            "confidence": 0.0149
+        },
+        {
+            "sound": "Inside, large room or hall",
+            "confidence": 0.0108
+        },
+        {
+            "sound": "Pigeon, dove",
+            "confidence": 0.0091
+        },
+        {
+            "sound": "Laughter",
+            "confidence": 0.0079
+        },
+        {
+            "sound": "Inside, small room",
+            "confidence": 0.0067
+        }
+    ]
+}

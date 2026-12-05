@@ -1,0 +1,197 @@
+Timestamp,Event,Details
+2026-11-16 10:59:49,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:09:43,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:10:36,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 11:10:38,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:10:40,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 11:10:44,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:10:47,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 11:10:59,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:11:01,VISUAL_WARNING,"Fire=True, Smoke=True"
+2026-11-16 11:11:09,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:11:48,MONITORING,No visual fire/smoke evidence detected.
+2026-11-16 11:11:50,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 11:12:07,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:12:09,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 11:12:11,MONITORING,No visual fire/smoke evidence detected.
+2026-11-16 11:18:02,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:18:31,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 11:18:39,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:18:41,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 11:21:06,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:21:19,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 11:21:31,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:27:27,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:27:40,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 11:27:42,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:27:47,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 11:27:49,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:29:22,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:29:35,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 11:29:37,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:31:06,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 11:31:12,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:31:15,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 11:31:17,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 11:31:24,VISUAL_WARNING,"Fire=False, Smoke=True"
+2026-11-16 13:40:16,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 13:40:19,MONITORING,No visual fire/smoke evidence detected.
+2026-11-16 13:40:49,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 13:40:52,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 13:40:54,MONITORING,No visual fire/smoke evidence detected.
+2026-11-16 13:40:56,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 13:40:59,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 13:41:01,MONITORING,No visual fire/smoke evidence detected.
+2026-11-16 13:41:08,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 13:41:10,MONITORING,No visual fire/smoke evidence detected.
+2026-11-16 13:41:19,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 13:41:21,MONITORING,No visual fire/smoke evidence detected.
+2026-11-16 13:41:27,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 13:41:29,MONITORING,No visual fire/smoke evidence detected.
+2026-11-16 13:41:34,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 13:41:36,MONITORING,No visual fire/smoke evidence detected.
+2026-11-16 13:41:40,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 13:41:43,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 13:41:45,MONITORING,No visual fire/smoke evidence detected.
+2026-11-16 13:44:56,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 13:45:27,MONITORING,No visual fire/smoke evidence detected.
+2026-11-16 13:45:31,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 13:45:34,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-16 13:45:38,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-16 13:45:40,MONITORING,No visual fire/smoke evidence detected.
+2026-11-16 13:45:53,VISUAL_WARNING,"Fire=True, Smoke=True"
+2026-11-16 13:45:57,MONITORING,No visual fire/smoke evidence detected.
+2026-11-16 13:46:00,VISUAL_WARNING,"Fire=False, Smoke=True"
+2026-11-16 13:46:12,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 10:57:36,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 10:57:40,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 10:57:42,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 10:58:24,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 10:58:26,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 10:58:28,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 10:58:30,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 10:58:34,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 10:58:36,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 10:58:39,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-18 10:58:41,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 10:58:49,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 10:58:51,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 10:58:55,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 10:58:58,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-18 10:59:00,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 10:59:06,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 10:59:08,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 10:59:15,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-18 10:59:17,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 10:59:28,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 10:59:30,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 10:59:50,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 10:59:54,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 11:00:03,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 11:00:05,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 11:00:14,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-18 11:00:16,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 11:00:19,VISUAL_WARNING,"Fire=False, Smoke=True"
+2026-11-18 11:00:21,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 11:00:23,VISUAL_WARNING,"Fire=False, Smoke=True"
+2026-11-18 11:00:26,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 11:26:41,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 11:26:43,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 11:26:52,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-18 11:26:58,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 11:27:05,VISUAL_WARNING,"Fire=False, Smoke=True"
+2026-11-18 11:27:07,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 11:27:59,VISUAL_WARNING,"Fire=False, Smoke=True"
+2026-11-18 11:28:01,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 11:28:12,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 11:28:14,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 11:28:24,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 11:28:26,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 11:28:46,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 11:28:48,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 11:29:15,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 11:29:17,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 11:30:14,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 11:30:16,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 11:30:34,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-18 11:30:36,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 11:31:02,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-18 11:31:04,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 11:31:18,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-18 11:31:20,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 11:31:24,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-18 11:31:27,MONITORING,No visual fire/smoke evidence detected.
+2026-11-18 11:31:55,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-22 16:30:47,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-22 16:30:50,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:31:01,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-22 16:31:07,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:31:34,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-22 16:31:39,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:31:41,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-22 16:31:43,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:32:04,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-22 16:32:09,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:32:19,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-22 16:32:21,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:32:27,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-22 16:32:29,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:32:38,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-22 16:32:42,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:34:03,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-22 16:34:05,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:35:35,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-22 16:35:39,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:35:42,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-22 16:35:46,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:35:49,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-22 16:35:51,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:42:42,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-22 16:43:09,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:43:19,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-22 16:43:21,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:44:11,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-22 16:44:13,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:44:17,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-22 16:44:21,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:44:26,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-22 16:44:28,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:44:34,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-22 16:44:36,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:45:09,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-22 16:45:11,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:45:16,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-22 16:45:18,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:45:32,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-22 16:45:34,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:45:38,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-22 16:45:40,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:45:47,VISUAL_WARNING,"Fire=False, Smoke=True"
+2026-11-22 16:45:50,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 16:46:12,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-22 16:46:14,MONITORING,No visual fire/smoke evidence detected.
+2026-11-22 17:11:47,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-28 13:39:07,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-28 13:39:52,MONITORING,No visual fire/smoke evidence detected.
+2026-11-28 14:22:43,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-28 14:22:49,MONITORING,No visual fire/smoke evidence detected.
+2026-11-28 14:23:02,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-28 14:23:04,MONITORING,No visual fire/smoke evidence detected.
+2026-11-28 14:23:14,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-28 14:23:16,MONITORING,No visual fire/smoke evidence detected.
+2026-11-28 14:23:25,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-28 14:23:27,MONITORING,No visual fire/smoke evidence detected.
+2026-11-28 14:23:30,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-28 14:23:39,MONITORING,No visual fire/smoke evidence detected.
+2026-11-30 13:27:37,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-30 13:28:56,MONITORING,No visual fire/smoke evidence detected.
+2026-11-30 13:28:58,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-30 13:29:00,MONITORING,No visual fire/smoke evidence detected.
+2026-11-30 13:29:05,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-30 13:29:07,MONITORING,No visual fire/smoke evidence detected.
+2026-11-30 13:29:28,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-30 13:29:32,MONITORING,No visual fire/smoke evidence detected.
+2026-11-30 13:29:34,INPUT_UNAVAILABLE,Vision or audio input is missing or stale.
+2026-11-30 13:29:36,MONITORING,No visual fire/smoke evidence detected.
+2026-11-30 13:30:41,VISUAL_WARNING,"Fire=True, Smoke=False"
+2026-11-30 13:30:51,MONITORING,No visual fire/smoke evidence detected.
